@@ -83,6 +83,7 @@ h2{font-family:var(--serif);font-weight:600;font-size:30px;margin:0 0 6px;letter
 .tool .tag{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--warm);font-weight:600}
 .tool h3{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px;margin:6px 0 8px;color:var(--accent)}
 .tool p{margin:0 0 14px;font-size:14px;color:var(--muted);flex:1}
+.tool .doi{font-size:12px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent);margin-top:6px}
 .tool .needs{font-size:12px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px}
 .note{font-size:13px;color:var(--muted);margin-top:18px}
 
@@ -204,29 +205,36 @@ footer{max-width:1040px;margin:auto;padding:28px 24px 50px;color:var(--muted);fo
 <section id="outils">
   <div class="kicker"><span class="fr">Outils</span><span class="en">Tools</span></div>
   <h2><span class="fr">Outils Python en accès libre</span><span class="en">Open-source Python tools</span></h2>
-  <p class="lead"><span class="fr">Des scripts pour Mercury (CCDC), des extensions pour GSAS-II et une application pour Bruker APEX6. Chaque projet a une notice en français et en anglais, avec l'installation sur Mac et sur Windows.</span><span class="en">Scripts for Mercury (CCDC), plugins for GSAS-II and an application for Bruker APEX6. Each project comes with a guide in English and French, including installation on macOS and Windows.</span></p>
+  <p class="lead"><span class="fr">Des scripts pour Mercury (CCDC), des extensions pour GSAS-II et une application pour Bruker APEX6. Chaque projet a une notice en français et en anglais, avec l'installation sur Mac et sur Windows, et un DOI Zenodo pour le citer.</span><span class="en">Scripts for Mercury (CCDC), plugins for GSAS-II and an application for Bruker APEX6. Each project comes with a guide in English and French, including installation on macOS and Windows, and a Zenodo DOI for citation.</span></p>
   <div class="tools">
     <a class="tool" href="https://github.com/yrousselin/mercury-ring-puckering"><span class="tag">Mercury</span><h3>mercury-ring-puckering</h3>
       <p class="fr">Paramètres de Cremer–Pople et conformation des cycles à 5 et 6 atomes, avec une carte par cycle.</p><p class="en">Cremer–Pople puckering parameters and conformation of 5- and 6-membered rings, with one plot per ring.</p>
-      <div class="needs">Mercury + CSD Python API</div></a>
+      <div class="needs">Mercury + CSD Python API</div>
+      <div class="doi">DOI 10.5281/zenodo.25333643</div></a>
     <a class="tool" href="https://github.com/yrousselin/mercury-cshm-csm-ccm"><span class="tag">Mercury</span><h3>mercury-cshm-csm-ccm</h3>
       <p class="fr">Forme, symétrie et chiralité de la sphère de coordination des métaux (CShM, CSM, CCM).</p><p class="en">Shape, symmetry and chirality of metal coordination spheres (CShM, CSM, CCM).</p>
-      <div class="needs">Mercury + cosymlib</div></a>
+      <div class="needs">Mercury + cosymlib</div>
+      <div class="doi">DOI 10.5281/zenodo.25333653</div></a>
     <a class="tool" href="https://github.com/yrousselin/mercury-raspa3-porosity"><span class="tag">Mercury</span><h3>mercury-raspa3-porosity</h3>
       <p class="fr">Porosité mesurée et simulée des MOF, ZIF et COF : simulations GCMC, surface BET, géométrie des pores.</p><p class="en">Measured vs simulated porosity of MOFs, ZIFs and COFs: GCMC simulations, BET surface area, pore geometry.</p>
-      <div class="needs">Mercury + RASPA3</div></a>
+      <div class="needs">Mercury + RASPA3</div>
+      <div class="doi">DOI 10.5281/zenodo.25333657</div></a>
     <a class="tool" href="https://github.com/yrousselin/gsasii-autoindex"><span class="tag">GSAS-II</span><h3>gsasii-autoindex</h3>
       <p class="fr">Indexation automatique d'un diagramme de poudre avec plusieurs méthodes comparées (Conograph, dichotomie, essai-erreur, GSAS-II).</p><p class="en">Auto-indexing of a powder pattern with several compared methods (Conograph, dichotomy, trial-and-error, GSAS-II).</p>
-      <div class="needs">GSAS-II · Conograph <span class="fr">(conseillé)</span><span class="en">(recommended)</span></div></a>
+      <div class="needs">GSAS-II · Conograph <span class="fr">(conseillé)</span><span class="en">(recommended)</span></div>
+      <div class="doi">DOI 10.5281/zenodo.25333665</div></a>
     <a class="tool" href="https://github.com/yrousselin/gsasii-cellsearch"><span class="tag">GSAS-II</span><h3>gsasii-cellsearch</h3>
       <p class="fr">Recherche de structures connues par la maille dans la COD, la CSD et des dossiers de CIF.</p><p class="en">Searches COD, CSD and local CIF folders for known structures by unit cell.</p>
-      <div class="needs">GSAS-II · Conograph <span class="fr">(conseillé)</span><span class="en">(recommended)</span></div></a>
+      <div class="needs">GSAS-II · Conograph <span class="fr">(conseillé)</span><span class="en">(recommended)</span></div>
+      <div class="doi">DOI 10.5281/zenodo.25333669</div></a>
     <a class="tool" href="https://github.com/yrousselin/gsasii-phasematch"><span class="tag">GSAS-II</span><h3>gsasii-phasematch</h3>
       <p class="fr">Identification interactive des phases d'un diagramme de poudre (search-match), y compris dans les mélanges.</p><p class="en">Interactive identification of the phases in a powder pattern (search-match), including mixtures.</p>
-      <div class="needs">GSAS-II + <span class="fr">index CSD / COD / CIF</span><span class="en">CSD / COD / CIF index</span></div></a>
+      <div class="needs">GSAS-II + <span class="fr">index CSD / COD / CIF</span><span class="en">CSD / COD / CIF index</span></div>
+      <div class="doi">DOI 10.5281/zenodo.25333673</div></a>
     <a class="tool" href="https://github.com/yrousselin/apex6-report"><span class="tag">Bruker APEX6</span><h3>apex6-report</h3>
       <p class="fr">Rapport expérimental à partir des fichiers d'APEX6 et de SAINT : maille, collecte, statistiques et résumé de la qualité des données.</p><p class="en">Experimental report from APEX6 and SAINT files: unit cell, data collection, statistics and a data-quality summary.</p>
-      <div class="needs"><span class="fr">Application macOS / Windows, ou Python</span><span class="en">macOS / Windows app, or Python</span></div></a>
+      <div class="needs"><span class="fr">Application macOS / Windows, ou Python</span><span class="en">macOS / Windows app, or Python</span></div>
+      <div class="doi">DOI 10.5281/zenodo.25333677</div></a>
   </div>
   <p class="note"><span class="fr">Ces outils ont été écrits avec l'aide de Claude (Anthropic) comme assistant de programmation, et s'appuient sur les logiciels et bibliothèques cités dans chaque projet.</span><span class="en">These tools were written with the help of Claude (Anthropic) as a coding assistant, and build on the software and libraries credited in each project.</span></p>
 </section>
